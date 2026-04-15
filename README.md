@@ -28,7 +28,7 @@ You need a modern web browser (Chrome, Edge, Firefox) and a webcam.
 ### Installation
 1.  **Clone the repo**
     ```bash
-    git clone https://github.com/SudipThapa-Arc/SAT0RU.git
+    git clone https://github.com/SudipThapa-Arc/cursed_techniques.git
     cd SAT0RU
     ```
 
